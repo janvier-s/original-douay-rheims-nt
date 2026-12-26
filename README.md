@@ -12,6 +12,7 @@ This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) tr
 | :--- | :--- |
 | [`A16049.xml`](A16049.xml) | The complete TEI P5 XML edition (all 800 pages). |
 | [`RULES.md`](RULES.md) | Editorial and transcription conventions. Read before editing. |
+| [`A16049-preview.pdf`](A16049-preview.pdf) | One-page preview of the text and its XML. After a release, `ZENODO_TOKEN=... python3 preview/attach_to_zenodo.py` rebuilds it (needs [Typst](https://typst.app)) and adds it to the new Zenodo version. |
 
 ## What's Improved Over the Original EEBO-TCP Release
 

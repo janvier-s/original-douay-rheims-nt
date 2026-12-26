@@ -1,0 +1,49 @@
+{
+  "file": "A16049.xml",
+  "zenodo_concept_id": "25654982",
+  "title": "The Rhemes New Testament (1582)",
+  "subtitle": "Preview of the TEI XML edition, in original spelling",
+  "intro": "This edition encodes the whole printed New Testament as one TEI P5 XML file: scripture, margin notes, annotations, and front and back matter, spelled as in the print. Below is a short sample of the text and of the XML behind it.",
+  "verse_mark": null,
+  "indent": 15,
+  "verses": {
+    "heading": "John 1:1-5",
+    "anchor": "<seg rend=\"decorInit\">I</seg><hi rend=\"smallcaps\">n</hi> THE beginning ″ vvas",
+    "count": 5,
+    "xml_end": "nothing."
+  },
+  "annotation": {
+    "heading": "From the annotations on John 1",
+    "anchor": "Was the word,]"
+  },
+  "markup": [
+    [
+      "<note place=\"margin\">",
+      "note printed in the margin"
+    ],
+    [
+      "<g ref=\"char:EOLhyphen\"/>",
+      "word broken at a line end in the print; joined in the reading text above"
+    ],
+    [
+      "<g ref=\"char:cmbAbbrStroke\">",
+      "macron marking an abbreviation, as printed"
+    ],
+    [
+      "<pb n=\"...\" facs=\"...\"/>",
+      "page break, with the printed page number and the scan"
+    ],
+    [
+      "<label type=\"milestone\">",
+      "verse number"
+    ],
+    [
+      "<hi rend=\"smallcaps\">",
+      "small capitals"
+    ],
+    [
+      "<foreign xml:lang=\"grc\">",
+      "Greek, Hebrew or Aramaic word"
+    ]
+  ]
+}
