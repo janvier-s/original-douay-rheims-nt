@@ -1,4 +1,4 @@
-# 1582 Rhemes New Testament — Editorial Rules & Transcription Conventions
+# 1582 Rhemes New Testament: Editorial Rules & Transcription Conventions
 
 This document records the exact rules, typesetting conventions, and technical requirements established for transcribing, proofreading, and publishing the **1582 Rhemes New Testament** on English Wikisource ([Index:1582_Rhemes_New_Testament.pdf](https://en.wikisource.org/wiki/Index:1582_Rhemes_New_Testament.pdf)) and maintaining the corresponding EEBO-TCP TEI XML corpus (`A16049.xml` in [original-douay-rheims-nt](https://github.com/janvier-s/original-douay-rheims-nt)).
 

@@ -1,8 +1,8 @@
-# The Rhemes New Testament (1582) — TEI XML Edition
+# The Rhemes New Testament (1582): TEI XML Edition
 
 A complete, print-verified, open TEI P5 XML edition of the **1582 Rhemes New Testament** (*The Nevv Testament of Iesvs Christ, translated faithfully into English out of the authentical Latin…*, Rhemes: John Fogny, 1582; STC 2884).
 
-This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) transcription (`A16049`) and systematically restores what the original keying left out or misread, checking the full 800-page volume against high-resolution 1582 facsimiles. The goal is faithful diplomatic transcription — preserving original 1582 spelling, long-s (`ſ`), `vv`, macrons, marginal notes, annotations, and original-language citations.
+This edition starts from the [EEBO-TCP](https://textcreationpartnership.org/) transcription (`A16049`) and systematically restores what the original keying left out or misread, checking the full 800-page volume against high-resolution 1582 facsimiles. The goal is faithful diplomatic transcription: preserving original 1582 spelling, long-s (`ſ`), `vv`, macrons, marginal notes, annotations, and original-language citations.
 
 ## Contents
 
