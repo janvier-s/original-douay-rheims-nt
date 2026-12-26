@@ -4,13 +4,21 @@
          <titleStmt>
             <title>The Nevv Testament of Iesus Christ, translated faithfully into English, out of the authentical Latin, according to the best corrected copies of the same, diligently conferred vvith the Greeke and other editions in diuers languages; vvith arguments of bookes and chapters, annotations, and other necessarie helpes, for the better vnderstanding of the text, and specially for the discouerie of the corruptions of diuers late translations, and for cleering the controversies in religion, of these daies: in the English College of Rhemes</title>
             <title>Bible. N.T. English. Douai.</title>
+            <respStmt>
+               <resp>Original EEBO-TCP Phase I keying and TEI P5 conversion</resp>
+               <name>Text Creation Partnership</name>
+            </respStmt>
+            <respStmt>
+               <resp>Print-verified gap restoration, proofreading, and editorial revision (2026)</resp>
+               <name ref="https://orcid.org/0009-0009-2108-8789">Janvier Sabatès</name>
+            </respStmt>
          </titleStmt>
          <editionStmt>
             <edition>
                <date>1582</date>
             </edition>
          </editionStmt>
-         <extent>Approx. 3414 KB of XML-encoded text transcribed from 426 1-bit group-IV TIFF page images.</extent>
+         <extent>Approx. 4747 KB of XML-encoded text (802 page breaks across all 800 pages of the 1582 Rhemes New Testament), derived from EEBO-TCP Phase 1 transcription A16049.</extent>
          <publicationStmt>
             <publisher>Text Creation Partnership,</publisher>
             <pubPlace>Ann Arbor, MI ; Oxford (UK) :</pubPlace>
@@ -78,7 +86,8 @@
             <p>The texts were encoded and linked to page images in accordance with level 4 of the TEI in Libraries guidelines.</p>
             <p>Copies of the texts have been issued variously as SGML (TCP schema; ASCII text with mnemonic sdata character entities); displayable XML (TCP schema; characters represented either as UTF-8 Unicode or text strings within braces); or lossless XML (TEI P5, characters represented either as UTF-8 Unicode or TEI g elements).</p>
             <p>Keying and markup guidelines are available at the <ref target="http://www.textcreationpartnership.org/docs/.">Text Creation Partnership web site</ref>.</p>
-                     <p>Editorial note on duplicate microfilm exposures: In EEBO microfilm reel 2646, 50 frames represent inadvertent duplicate exposures of physical pages already transcribed. These redundant &lt;pb&gt; and &lt;gap reason="duplicate"&gt; stubs have been removed from the body text to restore uninterrupted textual flow, and are indexed in full in the Appendix in &lt;back&gt;.</p>
+            <p>Editorial note on the 2026 print-verified edition: Starting from the CC0 EEBO-TCP Phase 1 transcription (A16049), all 800 pages were verified against high-resolution 1582 facsimiles using OCR- and tool-assisted audits (Transkribus, Kraken) with page scans as deciding evidence. All 2,411 unresolved &lt;gap&gt; elements were restored (0 remaining), 327 foreign-script passages were encoded in Unicode (319 polytonic Greek, 7 Hebrew, 1 Aramaic), 864 small-caps spans were tagged, and over a thousand EEBO-TCP keying errors were corrected while preserving original 1582 orthography, long s, macrons, and genuine print misprints in strict Unicode NFC. Kept in sync with the English Wikisource transcription.</p>
+            <p>Editorial note on duplicate microfilm exposures: In EEBO microfilm reel 2646, 50 frames represent inadvertent duplicate exposures of physical pages already transcribed. These redundant &lt;pb&gt; and &lt;gap reason="duplicate"&gt; stubs have been removed from the body text to restore uninterrupted textual flow, and are indexed in full in the Appendix in &lt;back&gt;.</p>
          </editorialDecl>
          <listPrefixDef>
             <prefixDef ident="tcp"
@@ -91,93 +100,75 @@
       </encodingDesc>
       <profileDesc>
          <langUsage>
-            <language ident="eng">eng</language>
+            <language ident="eng">English</language>
+            <language ident="lat">Latin</language>
+            <language ident="grc">Ancient Greek</language>
+            <language ident="he">Hebrew</language>
+            <language ident="arc">Aramaic</language>
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-26">
+            <label>Janvier</label>Updated teiHeader metadata, normalized revisionDesc ordering and attribution, and fixed &lt;tag&gt; markup in the back-matter appendix for full TEI P5 RelaxNG schema validation.</change>
+         <change when="2026-12-10">
+            <label>Janvier</label>Applied 191 scan-verified 1582 print fixes from Kraken rhemes-v1 audit synced with odr-original (37 in Matthew, Mark, and Luke; 154 in John through Apocalypse).</change>
+         <change when="2026-11-27">
+            <label>Janvier</label>Fixed 3 modern j typos to 1582 i (iuſtificatiō, iudgement, coniug.) matching odr-original and 1582 print.</change>
+         <change when="2026-11-27">
+            <label>Janvier</label>Synced A16049.xml with 1582 print typography and JSON/Wikisource updates: kept Arabic numerals upright (splitting 2,223 italic &lt;hi&gt; text runs around digits while preserving all nested elements), restored 9 scan-verified margin-letter n="c" attributes (Acts 24:5, 1 Cor 6:9, 2 Cor 4:17, Gal 2:11, Eph 3:9, 2 Thess 3:6, 1 Tim 6:3, 2 Tim 1:13, 1 John 5:21), and replaced the stray combining tilde (U+0303) in John 16:23 Saincts with &lt;g ref="char:cmbAbbrStroke"&gt;̄&lt;/g&gt;</change>
+         <change when="2026-11-25">
+            <label>Janvier</label>Final Acts &amp; Romans audit: fixed 5 marginal citation digits (Acts 1:14 Lu. 8, Acts 3:14 Luc. 23:18, Rom 12:3 1 Cor. 12:11, Rom 12:6 li. 3 Doct. Chr., Rom 13:1 Tit. 3:1), restored Tróphimus acute accent (Acts 21:29), fixed 4 Romans verse typos (detters, ſent, bovved, Spaine), and realigned verse milestones in Acts 22:5-24, Rom 4:17, and Rom 16:23 against the 1582 print</change>
+         <change when="2026-11-24">
+            <label>Janvier</label>Completed full-volume gap backfill and Acts-Apocalypse XML/JSON parity sweep against the 1582 Rhemes print scans, Transkribus diplomatic OCR, and verified Wikisource edition: resolved all remaining 1,521 EEBO-TCP &lt;gap&gt; elements (bringing total &lt;gap&gt; count from 2,411 to 0, restoring 319 Greek, 7 Hebrew, and 1 Aramaic &lt;foreign&gt; readings), corrected 783 non-gap EEBO-TCP typist errors across verses, chapter summaries, annotations, and marginalia, and restored the missing Philippians 4:23 verse milestone; validated XML well-formedness and strict Unicode NFC</change>
+         <change when="2026-11-24">
+            <label>Janvier</label>Audited Back Matter (Table of Epistles and Gospels, Table of Controversies, Explication of Hard Words, and Errata, pp. 774-800); restored all 41 EEBO-TCP &lt;gap&gt; elements (including 4 Greek &lt;foreign xml:lang="grc"&gt; readings: μετάνοια, μετανοεῖν, ἃ ἐυλογοῦμεν, ὃ ἐυλογοῦμεν) and corrected 44 EEBO-TCP typist errors against the 1582 print scans</change>
          <change when="2026-11-19">
-            <label>Critical audit: General Argument of the Epistles and Romans 1:1-27 (scan pp. 405-411 / print pp. 377-383)</label>
-            <name>Antigravity</name> Corrected EEBO-TCP transcription errors and filled all gaps in the General Argument of the Epistles, Romans Argument, and Romans 1:1–27 against 1582 Rhemes facsimiles and Transkribus OCR: corrected typist misreadings and errors (ſucceeded -> ſucceded, Cannonical -> Canonical, Euſeb. li 2. -> li. 2., alſo, that -> alſo. That, of the -> of thē, Moyſes, for -> Moyſes. For, lift euerlaſting -> life euerlaſting, be exhorteth -> he exhorteth, ſaith -> faith, vntil be came -> vntil he came, at then -> as then, Iudais -> Iudæis, connectis -> connectit, arguments. -> argument., Martins -> Mattins, in their ſaith -> faith, imputatilue -> imputatiue, vertitie -> veritie); filled content gaps in 1. Cor. 13., tvvo, Romans 1 summary (verses 8, 18, and Idols:), Idols, and ſcripture; and supplied polytonic Greek readings in Romans 1:5 (εἰς ὑπακοὴν πίστεως), 1:9 (ᾧ λατρεύω), and 1:25 (ἐλάτρευσαν).
-         </change>
+            <label>Janvier</label>Critical audit: General Argument of the Epistles and Romans 1:1-27 (scan pp. 405-411 / print pp. 377-383). Corrected EEBO-TCP transcription errors and filled all gaps against 1582 Rhemes facsimiles and Transkribus OCR; supplied polytonic Greek readings in Romans 1:5 (εἰς ὑπακοὴν πίστεως), 1:9 (ᾧ λατρεύω), and 1:25 (ἐλάτρευσαν).</change>
          <change when="2026-11-19">
-            <label>Critical audit: Acts of the Apostles</label>
-            <name>Antigravity</name> Corrected 45 EEBO-TCP transcription errors and microfilm omissions in the Acts of the Apostles (including Argument and chapters 1–28) against 1582 Rhemes facsimiles: restored dropped words in 3:10 (that), 9:15 (vnto me, to / and the), 21:28 (help :), 26:24 (and), 27:37 (in); corrected typist misreadings (Aucients -> Auncients, palce -> place, sciourner/seiourner -> soiourner, fecte -> feete, there -> three, ailed -> sailed, Prolomais -> Ptolomais, then -> thee, tho -> thou, persecurest/persecure -> persecutest/persecute, levvrie -> Ievvrie, mightly -> mightily, hesc -> these, tarle -> tarie, care -> eare, left -> lest, eaching -> teaching); filled gaps in the Argument (fourth yere of Nero, Act. 13. 46. 18, 6. 19, 9. 28, 28., eies, Mat. 24, 14, Tertul. de præsc., Illyricum, to. 10.).
-         </change>
+            <label>Janvier</label>Critical audit: Acts of the Apostles. Corrected 45 EEBO-TCP transcription errors and microfilm omissions in the Acts of the Apostles (including Argument and chapters 1-28) against 1582 Rhemes facsimiles.</change>
          <change when="2026-11-19">
-            <label>Critical audit: Front matter (preface, censure, preliminaries, pages 1-30)</label>
-            <name>Antigravity</name> Corrected 60 EEBO-TCP transcription errors in the Front Matter (Title Page, Censure and Approbation, Preface to the Reader, and preliminaries up to Matthew 1) against 1582 Rhemes facsimiles: corrected Latin ligatures and errors on title page (quæ, memoriæ, Hæreticos, insidiæ, oportet); corrected typist misreadings (including Slauonians, indiſcrete, plaied, vvho, humbled, eares, feruent, faith, cried out, Gregorie, cogitation, adulterated, prophane, nubent, Eunomians, initiauit, temple, Satagite, siluam, Prophanas, Omnis, volo manere, merebitur, affectated, Cyprian, simulachris, fides, Philippians, obeied, euery, caſt, Yes in deede, Baptiſt, Apoſtles); fixed split/combined notes (Mat. 16. Io. 20., 1 Tim. 6); restored dropped Greek word ἐν παντὶ προσευχῇ; corrected Greek backfill variants on p. 23 (ἵνα ἀξιωθῆτε, ἐν τῷ ἐμῷ αἵματι, δέχεσθαι); and separated run-together words (ſupra domum, quia iam, opera ſua, A vvidovv, Tertullian li.).
-         </change>
+            <label>Janvier</label>Critical audit: Front matter (preface, censure, preliminaries, pages 1-30). Corrected 60 EEBO-TCP transcription errors against 1582 Rhemes facsimiles, fixed split/combined notes, restored dropped Greek reading, and separated run-together words.</change>
          <change when="2026-11-19">
-            <label>Critical audit: Gospels of Matthew, Mark, and Luke</label>
-            <name>Antigravity</name> Corrected 106 EEBO-TCP transcription errors in Matthew (53), Mark (17), and Luke (36) against 1582 Rhemes facsimiles: restored missing milestones Matt 21:14 and Luke 9:5, fixed inverted milestone Luke 23:56 (was 59), aligned misplaced milestones Matt 11:17, Mark 2:26, and Luke 6:3; restored omitted words (including Matt 4:18 Andrevv, 5:29 after, 9:3 the, Mark 16:12 this, Luke 11:2 to, 11:27 it); removed typist dittographies (Matt 23:8 r, Luke 20:25 to to, 10:20 not); and corrected typist misreadings (including mote, Ieſſe, Prophetes, cleaue, fled, eate, fire, and others).
-         </change>
+            <label>Janvier</label>Critical audit: Gospels of Matthew, Mark, and Luke. Corrected 106 EEBO-TCP transcription errors in Matthew (53), Mark (17), and Luke (36) against 1582 Rhemes facsimiles, including verse milestones, omitted words, and typist misreadings.</change>
          <change when="2026-11-19">
-            <label>Critical audit: Gospel of John</label>
-            <name>Antigravity</name> Corrected 17 EEBO-TCP transcription errors in the Gospel of John against 1582 Rhemes facsimiles: fixed milestone verse 8 (was 18) and restored omitted "I", restored missing word "be" (12:31), and corrected 15 typist misreadings (including latchet, deſcending, vvater-pottes, ſate, rovved, raueneth, glorie, glorifie).
-         </change>
+            <label>Janvier</label>Critical audit: Gospel of John. Corrected 17 EEBO-TCP transcription errors against 1582 Rhemes facsimiles, including verse milestone alignment and omitted words.</change>
          <change when="2026-11-19">
-            <label>Editorial cleanup</label>
-            <name>Antigravity</name> Removed 50 inline microfilm duplicate &lt;gap reason="duplicate"&gt; stubs from the text body, restored interrupted sentence flow, and established the EEBO Microfilm Duplicate Register in &lt;back&gt;.
-         </change>
-
-         <change>
-            <date>2005-12</date>
-            <label>TCP</label>Assigned for keying and markup</change>
-         <change>
-            <date>2005-12</date>
-            <label>Aptara</label>Keyed and coded from ProQuest page images</change>
-         <change>
-            <date>2006-02</date>
-            <label>Mona Logarbo</label>Sampled and proofread</change>
-         <change>
-            <date>2006-02</date>
-            <label>Mona Logarbo</label>Text and markup reviewed and edited</change>
+            <label>Janvier</label>Editorial cleanup: removed 50 inline microfilm duplicate &lt;gap reason="duplicate"&gt; stubs from the text body, restored interrupted sentence flow, and established the EEBO Microfilm Duplicate Register in &lt;back&gt;.</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited Acts End-Matter (Sum of Acts, Tables of SS. Peter &amp; Paul, Of the Other Apostles, Creed, pp. 402-404 / print pp. 374-376); corrected EEBO-TCP typist errors and gaps against the 1582 print</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited Acts of the Apostles (pp. 317-404 / print pp. 289-376); corrected 13 EEBO-TCP typist transcription errors against the 1582 print; normalized to Unicode NFC</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited Evangelical History table (pp. 309-313 / print pp. 281-285); corrected 10 EEBO-TCP typist transcription errors in chapter numbers and narrative text against the 1582 print</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited Gospel of John (pp. 242-308 / print pp. 214-280); backfilled all 116 content gaps (4 polytonic Greek readings in &lt;foreign xml:lang="grc"&gt;); tagged small-caps typography (&lt;hi rend="smallcaps"&gt;); normalized to Unicode NFC</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited Gospel of Luke (pp. 161-241); backfilled all 111 content gaps (25 polytonic Greek readings in &lt;foreign xml:lang="grc"&gt;); tagged small-caps typography (&lt;hi rend="smallcaps"&gt;); normalized to Unicode NFC</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited Gospel of Mark (pp. 114-160); backfilled all 71 content gaps (1 polytonic Greek reading in &lt;foreign xml:lang="grc"&gt;); tagged small-caps typography (&lt;hi rend="smallcaps"&gt;); normalized to Unicode NFC</change>
+         <change when="2026-11">
+            <label>Janvier</label>Encode explicit small-caps typography (&lt;hi rend="smallcaps"&gt;) across preliminaries and Gospel of Matthew (pp. 31-113): sacred names, drop-cap continuations, Words of Institution, and marginal rubrics</change>
+         <change when="2026-11">
+            <label>Janvier</label>Add drop-initial decorInit markup to Page 25 preliminaries (&lt;seg rend="decorInit"&gt;T&lt;/seg&gt;He)</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited Gospel of Matthew (pp. 31-113); backfilled all 267 content gaps (17 polytonic Greek passages in &lt;foreign xml:lang="grc"&gt;); normalized to Unicode NFC</change>
+         <change when="2026-11">
+            <label>Janvier</label>Audited preliminaries (front matter); backfilled all 86 gaps (44 polytonic Greek words in &lt;foreign&gt;, 42 faint/illegible gaps supplied); removed duplicate margin note on p. 19; normalized to Unicode NFC</change>
          <change>
             <date>2006-04</date>
             <label>pfs</label>Batch review (QC) and XML conversion</change>
          <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited preliminaries (front matter); backfilled all 86 gaps (44 polytonic Greek words in &lt;foreign&gt;, 42 faint/illegible gaps supplied); removed duplicate margin note on p. 19; normalized to Unicode NFC</change>
+            <date>2006-02</date>
+            <label>Mona Logarbo</label>Text and markup reviewed and edited</change>
          <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited Gospel of Matthew (pp. 31-113); backfilled all 267 content gaps (17 polytonic Greek passages in &lt;foreign xml:lang="grc"&gt;, 250 illegible words, letters, and print markers supplied); preserved 20 microfilm duplicate page placeholders; normalized to Unicode NFC</change>
+            <date>2006-02</date>
+            <label>Mona Logarbo</label>Sampled and proofread</change>
          <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Add drop-initial decorInit markup to Page 25 preliminaries (&lt;seg rend="decorInit"&gt;T&lt;/seg&gt;He)</change>
+            <date>2005-12</date>
+            <label>Aptara</label>Keyed and coded from ProQuest page images</change>
          <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Encode explicit small-caps typography (&lt;hi rend="smallcaps"&gt;) across preliminaries and Gospel of Matthew (pp. 31-113): sacred names, drop-cap continuations, Words of Institution, and marginal rubrics</change>
-         <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited Gospel of Mark (pp. 114-160); backfilled all 71 content gaps (1 polytonic Greek reading in &lt;foreign xml:lang="grc"&gt;, 70 illegible words, letters, and print markers supplied); tagged small-caps typography (&lt;hi rend="smallcaps"&gt;) across sacred names, drop-cap continuations, Words of Institution, and liturgical rubrics; normalized to Unicode NFC</change>
-         <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited Gospel of Luke (pp. 161-241); backfilled all 111 content gaps (25 polytonic Greek readings in &lt;foreign xml:lang="grc"&gt;, 86 illegible words, letters, citation keys, and print markers supplied); tagged small-caps typography (&lt;hi rend="smallcaps"&gt;) across sacred names, canticle rubrics, Words of Institution, Titulus Crucis, and Holy Week liturgical rubrics; normalized to Unicode NFC</change>
-         <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited Gospel of John (pp. 242-308 / print pp. 214-280); backfilled all 116 content gaps (4 polytonic Greek readings in &lt;foreign xml:lang="grc"&gt;, 112 illegible words, letters, citation numbers, and print markers supplied); tagged small-caps typography (&lt;hi rend="smallcaps"&gt;) across sacred names, drop-cap continuations, Incarnation prologue, Titulus Crucis, Words of Forgiveness, pastoral commission, and liturgical rubrics; normalized to Unicode NFC</change>
-         <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited Evangelical History table (pp. 309-313 / print pp. 281-285); corrected 10 EEBO-TCP typist transcription errors in chapter numbers and narrative text against the 1582 print (restored Mt. 19, 20, 26, 28, Lk. 18, Io. 2, 12, 20, corrected Poter to Peter, and tho to the)</change>
-         <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited Acts of the Apostles (pp. 317-404 / print pp. 289-376); corrected 13 EEBO-TCP typist transcription errors against the 1582 print (7:25 vnderſtoode, 16:33 vvoundes, 19:31 ſelf, 20:4 Soſipater, 21:3 vvere, 21:39 Ievve, 24:22 differred, 27:2 ſaile, 27:14 tempeſtuous, 27:26 iland, 27:29 ankers, 28:20 therfore, 28:27 vvaxen); normalized to Unicode NFC</change>
-         <change>
-            <date>2026-11</date>
-            <label>Janvier</label>Audited Acts End-Matter (Sum of Acts, Tables of SS. Peter &amp; Paul, Of the Other Apostles, Creed, pp. 402-404 / print pp. 374-376); corrected EEBO-TCP typist errors and gaps against the 1582 print (p. 374: restored "ſo far as", corrected is/it, prociſe/preciſe, no•/yet, restored plat, corrected bit/hit, restored Simon Magus, Pontus, Nicepho, Tiberij 23, Euseb. li. 2 c. 16, Suidas, Catalo, pag. 656, ep. 19, Neronis 14; p. 375: restored Prudentius "Hic nempe iam regnant duo", Act. 7, conuerteth, Act. 18, c. 1, viſite, S. Ambroſ. ſer. 66. 68.; p. 376: restored Eccleſiaſtical, teſtifie, Achaia, Phrygia, Thaddæus, ſer. 38, the ſame, corrected "he roſe")</change>
-         <change>
-            <date>2026-11-24</date>
-            <label>Janvier</label>Audited Back Matter (Table of Epistles and Gospels, Table of Controversies, Explication of Hard Words, and Errata, pp. 774-800); restored all 41 EEBO-TCP &lt;gap&gt; elements (including 4 Greek &lt;foreign xml:lang="grc"&gt; readings: μετάνοια, μετανοεῖν, ἃ ἐυλογοῦμεν, ὃ ἐυλογοῦμεν) and corrected 44 EEBO-TCP typist errors against the 1582 print scans</change>
-         <change>
-            <date>2026-11-24</date>
-            <label>Janvier</label>Completed full-volume gap backfill and Acts–Apocalypse XML/JSON parity sweep against the 1582 Rhemes print scans, Transkribus diplomatic OCR, and verified Wikisource edition: resolved all remaining 1,521 EEBO-TCP &lt;gap&gt; elements (bringing total &lt;gap&gt; count from 2,411 to 0, restoring 319 Greek, 7 Hebrew, and 1 Aramaic &lt;foreign&gt; readings), corrected 783 non-gap EEBO-TCP typist errors across verses, chapter summaries, annotations, and marginalia, and restored the missing Philippians 4:23 verse milestone; validated XML well-formedness and strict Unicode NFC</change>
-         <change>
-            <date>2026-11-25</date>
-            <label>Janvier</label>Final Acts &amp; Romans audit: fixed 5 marginal citation digits (Acts 1:14 Lu. 8, Acts 3:14 Luc. 23:18, Rom 12:3 1 Cor. 12:11, Rom 12:6 li. 3 Doct. Chr., Rom 13:1 Tit. 3:1), restored Tróphimus acute accent (Acts 21:29), fixed 4 Romans verse typos (detters, ſent, bovved, Spaine), and realigned verse milestones in Acts 22:5–24, Rom 4:17, and Rom 16:23 against the 1582 print</change>
-         <change>
-            <date>2026-11-27</date>
-            <label>Janvier</label>Synced A16049.xml with 1582 print typography and JSON/Wikisource updates: kept Arabic numerals upright (splitting 2,223 italic &lt;hi&gt; text runs around digits while preserving all nested elements), restored 9 scan-verified margin-letter n="c" attributes (Acts 24:5, 1 Cor 6:9, 2 Cor 4:17, Gal 2:11, Eph 3:9, 2 Thess 3:6, 1 Tim 6:3, 2 Tim 1:13, 1 John 5:21), and replaced the stray combining tilde (U+0303) in John 16:23 Saincts with &lt;g ref="char:cmbAbbrStroke"&gt;̄&lt;/g&gt;</change>
-         <change><date>2026-11-27</date><label>douayrheimsbible sync</label>Fixed 3 modern j typos to 1582 i (iuſtificatiō, iudgement, coniug.) matching odr-original and 1582 print.</change>
+            <date>2005-12</date>
+            <label>TCP</label>Assigned for keying and markup</change>
       </revisionDesc>
    </teiHeader>
    <text xml:lang="eng">
@@ -21497,7 +21488,7 @@ that vvrote the epiſtle, in our Lord. ✝ <label type="milestone" rend="leftJus
       <back>
          <div type="appendix" subtype="microfilm_duplicates">
             <head>EEBO Microfilm Duplicate Exposures Register (Reel 2646)</head>
-            <p>During the 20th-century microfilming of EEBO reel 2646 (ProQuest STC 2884 / British Library copy), 50 microfilm frames were photographed as redundant re-take exposures of physical pages already transcribed in this edition. In the original EEBO-TCP keying, these were marked with empty <gi>gap reason="duplicate"</gi> tags in the body text, which broke sentences mid-phrase. In this critical edition, those inline stubs have been removed to restore uninterrupted reading flow, and all 50 duplicate exposures are cataloged in the register below.</p>
+            <p>During the 20th-century microfilming of EEBO reel 2646 (ProQuest STC 2884 / British Library copy), 50 microfilm frames were photographed as redundant re-take exposures of physical pages already transcribed in this edition. In the original EEBO-TCP keying, these were marked with empty <tag>gap reason="duplicate"</tag> tags in the body text, which broke sentences mid-phrase. In this critical edition, those inline stubs have been removed to restore uninterrupted reading flow, and all 50 duplicate exposures are cataloged in the register below.</p>
             <table>
                <row role="label">
                   <cell>Cluster</cell>

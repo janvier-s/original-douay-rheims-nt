@@ -1,0 +1,61 @@
+{
+  "title": "The Rhemes New Testament (1582): Print-Verified TEI P5 XML Edition (A16049)",
+  "upload_type": "dataset",
+  "description": "<p>A complete, print-verified, open TEI P5 XML diplomatic edition of the <strong>1582 Rhemes New Testament</strong> (<em>The Nevv Testament of Iesvs Christ, translated faithfully into English out of the authentical Latin...</em>, Rhemes: John Fogny, 1582; STC 2884, ESTC S102491), translated chiefly by Gregory Martin at the English College of Rhemes.</p><p>Derived from the EEBO-TCP Phase I transcription (<code>A16049</code>), this edition checks all 800 pages against high-resolution 1582 facsimiles, restoring all 2,411 unresolved <code>&lt;gap&gt;</code> placeholders (0 remaining), encoding all 327 foreign-script passages in Unicode (319 polytonic Greek, 7 Hebrew, 1 Aramaic), tagging 864 small-caps spans, moving 50 accidental EEBO reel-2646 microfilm duplicate frames to a <code>&lt;back&gt;</code> appendix register, and correcting over a thousand keying errors while preserving original 1582 orthography (long s, <code>vv</code>, <code>u</code>/<code>v</code>, macrons, marginalia, annotations, and original print misprints) in strict Unicode NFC.</p>",
+  "access_right": "open",
+  "license": "cc0-1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Text Creation Partnership"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Sabatès, Janvier",
+      "orcid": "0009-0009-2108-8789",
+      "type": "Editor"
+    }
+  ],
+  "keywords": [
+    "TEI P5",
+    "Douay-Rheims Bible",
+    "Rhemes New Testament",
+    "1582",
+    "EEBO-TCP",
+    "A16049",
+    "STC 2884",
+    "Early Modern English",
+    "diplomatic transcription",
+    "digital scholarly edition",
+    "biblical studies",
+    "corpus linguistics"
+  ],
+  "notes": "Historical print witness: Rhemes, John Fogny, 1582; STC 2884, ESTC S102491. Base transcription: EEBO-TCP Phase I, A16049 (EEBO image set 2646, Eton College Library copy), dedicated to the public domain under CC0 1.0.",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/textcreationpartnership/A16049",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/janvier-s/original-douay-rheims-ot",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/janvier-s/original-douay-rheims",
+      "relation": "isSourceOf",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://en.wikisource.org/wiki/Index:1582_Rhemes_New_Testament.pdf",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}
